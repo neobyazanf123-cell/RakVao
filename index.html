@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title> RakVao — Продвижение бренда и одежды</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background-color: #1a1a1a;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            color: #ffcc00; /* оттенок радости */
+        }
+        nav {
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+        }
+        nav a {
+            color: #fff;
+            padding: 14px 20px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background-color: #ffcc00;
+            color: #000;
+        }
+        section {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #1a1a1a;
+            border-bottom: 2px solid #ffcc00;
+            padding-bottom: 10px;
+        }
+        .services ul {
+            list-style: none;
+            padding: 0;
+        }
+        .services li {
+            background: #fff;
+            margin: 10px 0;
+            padding: 15px;
+            border-left: 5px solid #ffcc00;
+        }
+        footer {
+            background-color: #1a1a1a;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            max-width: 400px;
+        }
+        .contact-form input, .contact-form textarea {
+            margin: 10px 0;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+        .contact-form button {
+            background-color: #ffcc00;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .contact-form button:hover {
+            background-color: #e6b800;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>RakVao</h1>
+        <p>Реклама бренда и одежды</p>
+    </header>
+
+    <nav>
+        <a href="#about">О себе</a>
+        <a href="#services">Услуги</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+
+    <section id="about">
+        <h2>О себе</h2>
+        <p>Я специалист, который помогает молодым брендам и дизайнерам заявить о себе. 
+Моя работа заключается в том, чтобы сделать ваш бизнес заметным и привлекательным для клиентов, используя доступные рекламные инструменты.<br><br>
+• Миссия — поддержать тех, кто создал свой бренд, и дать им возможность продвигать его без огромных затрат.<br>
+• Цель — увеличить узнаваемость, привлечь внимание аудитории и сформировать положительный имидж о вашей продукции.<br>
+• Методы — создание недорогой рекламы в Instagram, пост видео-рекламы для аудитории.<br>
+• Результат — ваш бренд становится ближе к людям, а клиенты видят его уникальность и ценность.<br><br>
+
+
+Я существую для того, чтобы бизнес получил шанс на развитие и рост, даже если бюджет ограничен.</p>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Услуги</h2>
+        <ul>
+            <li><strong>Продвижение вашего бренда через видео-рекламу в Instagram</strong> — Реклама вашей вещи/бренда для лояльной аудитории с вектором на увеличение покупателей вашей продукции.</li>
+            <li><strong>Продвижение вашего бренда через TikTok</strong> - В разработке...</li>
+    </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Контакты</h2>
+        <p>Заполните форму, а затем перейдите в Instagram для отправки:</p>
+        <form class="contact-form" 
+              onsubmit="window.open('https://www.instagram.com/bragin._technology?igsh=MTZoYTJoazNxczFscA%3D%3D&utm_source=qr','_blank'); return false;">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="email" placeholder="Ваш email" required>
+            <textarea rows="5" placeholder="Ваше сообщение"></textarea>
+            <button type="submit">Отправить</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 RakVao. Все права защищены.</p>
+    </footer>
+</body>
+</html>
